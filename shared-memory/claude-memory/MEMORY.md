@@ -33,4 +33,5 @@
 - [Отправка в Telegram-темы](reference_telegram_threads.md) — плагинный reply НЕ умеет темы (всё в General); слать через scripts/tg-send.sh --thread <id>; Эстехим=1624, fruitpedicure.ru=1967, FrutPed=49
 - [Paganel avatar](reference_paganel_avatar.md) — paganel-avatar.png в workspace; avatar.png = Amber
 - [Трейдинг-направление](project_trading_direction.md) — ресёрч 24.11.2026 сделан, предложен «ИИ-журнал трейдера», ждём go Павла
+- [Проект «Автомонтаж»](project_automontage.md) — done-for-you монтаж рилс для бьюти по подписке; тема 2523; ждём ответы Павла на 3 стартовых вопроса
 - [Claude auth expires ~30d](reference_claude_auth_expiry.md) — последний /login 2026-12-08, напомнить Павлу ~4 января (см. HEARTBEAT.md)
