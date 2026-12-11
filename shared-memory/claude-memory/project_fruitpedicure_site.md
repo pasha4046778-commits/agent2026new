@@ -31,3 +31,5 @@ metadata:
 - ТЕХ-РЕЦЕПТ аудита (пригодится): dig/whois (хостинг по NS/MX/IP), curl -I/-w (заголовки, TTFB, http_version), grep HTML (generator/themes/plugins/SEO-теги), wp-json/wc/store/v1/products?per_page=1 → заголовок x-wp-total = число товаров, Chrome headless --screenshot (desktop/mobile).
 
 Связано: [[fp-corporate-site]] (Эстехим, тема 1624), [[reference_beget_fp_access]], [[project-backup-system]].
+
+**2026-12-09/10 — КП и демо магазина.** Два КП отправлены в тему (КП1 модернизация WP, КП2 новый магазин на hab; exports/fruitpedicure-kp/). 2026-12-10 по идее Павла (msg 2583) собрано демо по КП2: **https://estechim.gudhab.com/shop/** — исходники и сборка в demos/fruitpedicure-shop/ (build.py → out/ → /var/www/estechim-demo/external/shop/). Особенность клиента: три уровня цен (клиент/мастер/инструктор) — в демо переключатель группы. Тексты главной и условия доставки — мои заглушки, ждут правок Елены. Статус: ждём просмотр Павла и отправку Елене.
