@@ -35,3 +35,5 @@
 - [Трейдинг-направление](project_trading_direction.md) — ресёрч 24.11.2026 сделан, предложен «ИИ-журнал трейдера», ждём go Павла
 - [Проект «Автомонтаж»](project_automontage.md) — done-for-you монтаж рилс для бьюти по подписке; тема 2523; ждём ответы Павла на 3 стартовых вопроса
 - [Claude auth expires ~30d](reference_claude_auth_expiry.md) — последний /login 2026-12-08, напомнить Павлу ~4 января (см. HEARTBEAT.md)
+- [Картинки через Amber](reference_amber_images.md) — своего генератора нет, AI Studio без баланса; иллюстрации заказывать у Amber: openclaw agent --agent main (image_gen по рефшиту)
+- [Рекламные рилсы gudhab](feedback_gudhab_ad_reels.md) — сюжет с реалистичными кадрами Amber + стиль hab; листающийся шаблон «слабовато»; конвейер exports/ig-reels/ad2/
