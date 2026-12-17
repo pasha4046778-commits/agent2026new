@@ -32,7 +32,7 @@
 - [Протокол веб-разработки v1.0](project_webdev_protocol.md) — единый стандарт для всех проектов (стек 2026 + OWASP Top 10:2025 + наши правила); PDF в strategy/webdev-protocol/; черновик на утверждении Павла, следовать на каждом проекте
 - [Отправка в Telegram-темы](reference_telegram_threads.md) — плагинный reply НЕ умеет темы (всё в General); слать через scripts/tg-send.sh --thread <id>; Эстехим=1624, fruitpedicure.ru=1967, FrutPed=49
 - [Paganel avatar](reference_paganel_avatar.md) — paganel-avatar.png в workspace; avatar.png = Amber
-- [Трейдинг-направление](project_trading_direction.md) — ресёрч 24.11.2026 сделан, предложен «ИИ-журнал трейдера», ждём go Павла
+- [Трейдинг-направление](project_trading_direction.md) — go от Павла 16.12.2026: строим бота-тренера трейдера (demos/trade-coach); ждём токен бота и выгрузку сделок; конкуренты TMM, Scope360
 - [Проект «Автомонтаж»](project_automontage.md) — done-for-you монтаж рилс для бьюти по подписке; тема 2523; ждём ответы Павла на 3 стартовых вопроса
 - [Claude auth expires ~30d](reference_claude_auth_expiry.md) — последний /login 2026-12-08, напомнить Павлу ~4 января (см. HEARTBEAT.md)
 - [Картинки через Amber](reference_amber_images.md) — своего генератора нет, AI Studio без баланса; иллюстрации заказывать у Amber: openclaw agent --agent main (image_gen по рефшиту)
