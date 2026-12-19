@@ -37,3 +37,4 @@
 - [Claude auth expires ~30d](reference_claude_auth_expiry.md) — последний /login 2026-12-08, напомнить Павлу ~4 января (см. HEARTBEAT.md)
 - [Картинки через Amber](reference_amber_images.md) — своего генератора нет, AI Studio без баланса; иллюстрации заказывать у Amber: openclaw agent --agent main (image_gen по рефшиту)
 - [Рекламные рилсы gudhab](feedback_gudhab_ad_reels.md) — сюжет с реалистичными кадрами Amber + стиль hab; листающийся шаблон «слабовато»; конвейер exports/ig-reels/ad2/
+- [Канал ностальгии по СССР](project_ussr_nostalgia_channel.md) — тема 2903; пилот «Школьный портфель» одобрен 18.12.2026, ElevenLabs оплачен 19.12, пилоты №1 (v2) и №2 «Гранёный стакан» отправлены, ждём выбор формата и название; конвейер exports/yt-ussr/
